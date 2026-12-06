@@ -11,8 +11,8 @@ m-steak.jpg	https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggi
 m-risotto.jpg	https://unsplash.com/photos/mushroom-risotto-dinner-with-parmesan-gg_PV3EvCaM	khloe arledge
 m-tiramisu.jpg	https://unsplash.com/photos/a-delicious-tiramisu-dessert-in-a-glass-dish-v5m_Dm7BQ_c	mediha ekici
 m-pannacotta.jpg	https://unsplash.com/photos/strawberry-on-white-ceramic-plate-eKEBV50VeZs	Adél Grőber
-g-room.jpg	https://unsplash.com/photos/a-dining-room-with-a-lot-of-tables-and-chairs-vG-HDgrepRg	Zoshua Colah
-g-kitchen.jpg	https://unsplash.com/photos/chef-preparing-food-in-a-busy-kitchen-qwempg71wDY	Eugeniya Belova
+g-room.jpg	https://unsplash.com/photos/white-and-brown-dining-table-and-chairs-ZimlF1xeZ8k	Chesley McCarty
+g-kitchen.jpg	https://unsplash.com/photos/a-plate-of-food-with-a-chef-in-the-background-AUUo1nQL-Mo	Giusi Borrasi
 g-table.jpg	https://unsplash.com/photos/a-table-with-plates-and-glasses-on-it-wOvVc0zuynM	Max Griss
-g-bar.jpg	https://unsplash.com/photos/rows-of-dark-glass-wine-bottles-stacked-on-shelves-Sx15E8AtZh0	Joao Vitor Marcilio
+g-bar.jpg	https://unsplash.com/photos/a-row-of-wine-glasses-sitting-on-top-of-a-wooden-table-efjNhdPEHj4	José León
 g-pasta.jpg	https://unsplash.com/photos/person-holding-white-ceramic-mug-with-brown-liquid-0AO26WNtGmU	Margaret Jaszowska
