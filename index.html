@@ -303,7 +303,7 @@ list.addEventListener("click",e=>pick(e.target.closest("li")));
 list.addEventListener("focusin",e=>pick(e.target.closest("li")));
 show("Pasta");
 $("track").innerHTML=[["Amuse","화덕 포카치아","올리브오일과 로즈마리"],["Antipasto","부라타와 토마토","바질 오일, 말돈 소금"],["Primo","트러플 탈리아텔레","블랙 트러플, 숙성 치즈"],["Primo","시금치 라비올리","리코타, 세이지 버터"],["Secondo","화덕 한우 채끝","구운 제철 채소"],["Dolce","티라미수","에스프레소, 마스카포네"]].map(([a,b,c])=>`<div class="step"><span class="serif">${a}</span><b>${b}</b><span>${c}</span></div>`).join("");
-$("gal").innerHTML=[["g-room.jpg","저녁 7시의 메인 홀"],["g-kitchen.jpg","셰프가 마무리하는 오픈 키친"],["g-table.jpg","창가 2인석"],["g-bar.jpg","와인 셀러와 바 카운터"],["g-pasta.jpg","아침마다 뽑는 생면"]].map(([s,c])=>`<figure><img src="images/${s}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join("");
+$("gal").innerHTML=[["g-room.jpg","햇살 드는 메인 홀"],["g-kitchen.jpg","셰프가 마무리하는 오픈 키친"],["g-table.jpg","창가 2인석"],["g-bar.jpg","와인잔이 놓인 바 테이블"],["g-pasta.jpg","아침마다 뽑는 생면"]].map(([s,c])=>`<figure><img src="images/${s}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join("");
 const wk=["일","월","화","수","목","금","토"];
 const today=new Date();today.setHours(0,0,0,0);
 const days=[...Array(10)].map((_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return d});
