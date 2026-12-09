@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메뉴 | 비스트로 오르조</title>
+<meta name="description" content="비스트로 오르조의 안티파스티, 생면 파스타, 화덕 요리, 디저트와 평일 런치 세트.">
+<meta property="og:title" content="메뉴 | 비스트로 오르조">
+<meta property="og:description" content="비스트로 오르조의 안티파스티, 생면 파스타, 화덕 요리, 디저트와 평일 런치 세트.">
+<meta property="og:image" content="images/h-pasta.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23d2412c'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='%23fff'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="비스트로 오르조 홈">Orzo<b>.</b><small>비스트로 오르조</small></a>
+    <nav class="gnav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="menu.html" aria-current="page">메뉴</a><a href="course.html">코스 · 와인</a><a href="story.html">이야기</a><a href="gallery.html">공간</a><a href="reserve.html">예약 · 오시는 길</a><a class="btn" href="reserve.html">테이블 예약</a></nav>
+    <button class="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="phead">
+  <span class="num"><b>02</b> / 06</span>
+  <div class="wrap">
+    <div><h1 class="rv"><span class="serif">Il menu</span>메뉴</h1></div>
+    <div><p class="rv d1">메뉴 이름에 마우스를 올리거나 누르면 사진이 바뀝니다. 모든 파스타는 글루텐 프리 면으로 바꿀 수 있습니다(+3,000원).</p><div class="crumb rv d2"><a href="index.html">홈</a> / 메뉴</div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="tabs rv" id="tabs" role="tablist" aria-label="메뉴 분류"></div>
+    <div class="mwrap">
+      <ul class="mlist rv" id="list"></ul>
+      <figure class="dish rv d1" style="margin:0"><img id="dimg" src="images/m-tagliatelle.jpg" alt="트러플 탈리아텔레"><figcaption id="dcap">트러플 탈리아텔레 · 26,000원</figcaption></figure>
+    </div>
+    <p class="mnote">메뉴는 계약 농가의 채소 사정에 따라 주마다 조금씩 바뀝니다. 알레르기가 있으시면 주문 전에 말씀해 주세요.</p>
+  </div>
+</section>
+<section class="band" style="background:var(--card)">
+  <div class="wrap">
+    <span class="eb rv">Pranzo</span>
+    <h2 class="h2 rv d1">평일 런치 세트</h2>
+    <p class="lead rv d2">화요일부터 금요일, 11:30부터 14:30까지. 포카치아와 오늘의 수프가 함께 나옵니다.</p>
+    <div class="lunch">
+      <article class="rv"><h3>프란조 A</h3><div class="pr">24,000<small>원</small></div><ul><li>화덕 포카치아</li><li>오늘의 수프</li><li>파스타 1종 선택</li><li>아메리카노</li></ul></article>
+      <article class="rv d1" style="border-color:var(--tom)"><span class="bdg">가장 인기</span><h3>프란조 B</h3><div class="pr">32,000<small>원</small></div><ul><li>프란조 A 구성</li><li>부라타 샐러드 하프</li><li>티라미수 또는 판나코타</li></ul></article>
+      <article class="rv d2"><h3>프란조 2인</h3><div class="pr">68,000<small>원</small></div><ul><li>안티파스토 1종</li><li>파스타 2종</li><li>화덕 채끝 하프 150g</li><li>디저트 2개</li></ul></article>
+    </div>
+  </div>
+</section>
+<script>window.MENU={"Antipasti": [["부라타와 제철 토마토", "Burrata", "19,000", "m-burrata.jpg", "크리미한 부라타 치즈에 완숙 토마토와 바질 오일.", "인기"], ["소고기 카르파초", "Carpaccio", "22,000", "m-carpaccio.jpg", "얇게 저민 한우 우둔에 루콜라, 파르미지아노, 레몬.", ""]], "Pasta": [["트러플 탈리아텔레", "Tagliatelle", "26,000", "m-tagliatelle.jpg", "생면 탈리아텔레에 버터, 파르미지아노, 블랙 트러플.", "대표"], ["정통 카르보나라", "Carbonara", "23,000", "m-carbonara.jpg", "관찰레와 달걀 노른자, 페코리노로만 만드는 로마식.", ""], ["라구 파파르델레", "Pappardelle", "25,000", "m-ragu.jpg", "여섯 시간 끓인 소고기 라구와 넓은 생면.", ""]], "Secondi": [["화덕 채끝 스테이크", "Bistecca", "48,000", "m-steak.jpg", "장작 화덕에 구운 한우 채끝 300g, 구운 채소 곁들임.", "2인 추천"], ["포르치니 리소토", "Risotto", "27,000", "m-risotto.jpg", "포르치니 버섯과 카르나롤리 쌀, 숙성 파르미지아노.", ""]], "Dolci": [["클래식 티라미수", "Tiramisù", "11,000", "m-tiramisu.jpg", "에스프레소에 적신 사보이아르디와 마스카포네.", ""], ["바닐라 판나코타", "Panna cotta", "10,000", "m-pannacotta.jpg", "마다가스카르 바닐라와 제철 과일 콤포트.", ""]]};</script>
+<section class="cta">
+  <span class="ring" style="width:520px;height:520px"></span><span class="ring" style="width:820px;height:820px"></span><span class="ring" style="width:1120px;height:1120px"></span>
+  <div class="wrap" style="position:relative">
+    <h2 class="rv">오늘 저녁, <span class="serif">a tavola!</span></h2>
+    <p class="rv d1">열네 석뿐이라 주말 저녁은 일찍 마감됩니다. 원하시는 날짜와 시간을 먼저 잡아 두세요.</p>
+    <a class="btn rv d2" href="reserve.html">빈자리 확인하기 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</section>
+<nav class="pnav" aria-label="페이지 이동"><a href="index.html"><small>PREV</small><b>홈</b></a><a href="course.html"><small>NEXT</small><b>코스 · 와인</b></a></nav>
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="cols">
+      <div><div class="logo">Orzo<b>.</b></div><p style="margin-top:16px">생면 파스타와 장작 화덕의 작은 비스트로<br>서울 용산구 한남대로 00길 00, 1층</p></div>
+      <div><h4>PAGES</h4><ul><li><a href="index.html">홈</a></li><li><a href="menu.html">메뉴</a></li><li><a href="course.html">코스 · 와인</a></li><li><a href="story.html">이야기</a></li><li><a href="gallery.html">공간</a></li><li><a href="reserve.html">예약 · 오시는 길</a></li></ul></div>
+      <div><h4>HOURS</h4><ul><li>화-일 11:30 - 22:00</li><li>브레이크 15:00 - 17:30</li><li>매주 월요일 휴무</li></ul></div>
+      <div><h4>CONTACT</h4><ul><li><a href="tel:020000000">02-000-0000</a></li><li>hello@orzo.example</li><li>인스타그램 @orzo.example</li></ul></div>
+    </div>
+    <p class="note">이 사이트는 pagemate82 포트폴리오용으로 제작한 가상의 레스토랑입니다. 상호, 주소, 연락처, 가격은 예시이며 사진은 Unsplash 무료 라이선스 이미지를 사용했습니다.</p>
+  </div>
+</footer>
+<a class="fab" href="reserve.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12.5" rx="2"/><path d="M3 8.5h14M7 2.5v4M13 2.5v4"/></svg>테이블 예약</a>
+<script src="main.js"></script>
+</body>
+</html>
